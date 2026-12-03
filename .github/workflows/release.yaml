@@ -90,7 +90,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Validate image
-        uses: conforma/action-validate-image@89f57b08af45ae1364b5e4b2d746436e91be97e0 # v1.0.427
+        uses: conforma/action-validate-image@c28ab203d5983305d79b0ce7e859c5d1f6792a42 # v1.0.428
         with:
           image: ${{ needs.build.outputs.image }}@${{ needs.build.outputs.digest }}
           identity: https:\/\/github\.com\/(slsa-framework\/slsa-github-generator|${{ github.repository_owner }}\/${{ github.event.repository.name }})\/
